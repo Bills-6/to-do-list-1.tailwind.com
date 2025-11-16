@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* content */
+@layer components {
+	/* task component */
+	.task {
+		@apply p-4 bg-gray-400 w-full rounded-4xl flex items-center justify-between;
+	}
+	.wrapper-check {
+		@apply w-[30px] h-[30px] rounded-full overflow-hidden;
+	}
+	.input-check {
+		@apply block w-full h-full rounded-full hover:cursor-pointer;
+	}
+	.task-content {
+		@apply grow block h-full p-1 font-bold focus:outline-none text-base text-center lg:text-3xl md:text-2xl;
+	}
+	.button-delete-task {
+		@apply w-[30px] h-[30px] flex items-center justify-center hover:cursor-pointer hover:scale-[1.1];
+	}
+}
